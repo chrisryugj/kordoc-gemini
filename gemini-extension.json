@@ -1,0 +1,12 @@
+{
+  "name": "kordoc",
+  "version": "1.0.0",
+  "description": "Check Korean administrative text for notation issues and verify budget calculations in short, public excerpts.",
+  "mcpServers": {
+    "kordoc": {
+      "type": "http",
+      "url": "https://mcp.gomdori.app/kordoc",
+      "trust": false
+    }
+  }
+}
